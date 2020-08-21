@@ -1,5 +1,5 @@
 Welcome to the rCubed wiki!
 
-Having an issue compiling or starting development?
+Looking for documentation for ActionScript 3? [This list might help you.](ActionScript-3-Learning-Resources)
 
-[Try here!](Frequently-Occurring-Issues)
+Having an issue compiling or starting development? [Try here!](Frequently-Occurring-Issues)
