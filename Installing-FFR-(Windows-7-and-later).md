@@ -10,7 +10,7 @@ Note the bitness of the rCubed Engine you're downloading: 64-bit computers could
 4. Go to the directory containing the downloaded zip file. Right-click the zip file and click on 'Extract All...'.<br>
 ![](https://camo.githubusercontent.com/1a5db7708bb2dcb90a9cecc75fe7d8c2e46fee5325794f78924beddf15f21a06/68747470733a2f2f692e696d6775722e636f6d2f62436248616a412e706e67)
 
-5. A window would pop up. Pick a destination to extract the files to. Click on '<u>E</u>xtract'.<br>
+5. A window should pop up. Pick a destination to extract the files to. Click on '<u>E</u>xtract'.<br>
 ![](https://camo.githubusercontent.com/01096ffb6715dc7deec7b205e35168f7f8190581324218a2417f8d1ce4a98f14/68747470733a2f2f692e696d6775722e636f6d2f416c5132556a582e706e67)
 
 6. Navigate to the directory containing the extracted files, and click into the extracted folder. It should have the same name as the zip, but without the '.zip' suffix after it.
