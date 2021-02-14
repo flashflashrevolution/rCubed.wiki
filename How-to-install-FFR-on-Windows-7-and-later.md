@@ -12,7 +12,7 @@ Go to the directory containing the downloaded zip file Right-click the zip file 
 ![](https://i.imgur.com/URXZOTt.png)
 
 A window would popup and ask you to pick a destination to extract the files to. You may pick a directory to extract the game files into. Click on 'Extract'.
-![](https://i.imgur.com/bMQWS44.png)
+![](https://i.imgur.com/AlQ2UjX.png)
 
 Navigate to the directory containing the extracted files, and click into the extracted folder. It should have the same name as the zip, but without the '.zip' suffix after it.
 ![](https://i.imgur.com/pQIHH1L.png)
@@ -21,4 +21,4 @@ Click into the folder named 'R3Release'. Double-click on the file named 'R3.exe'
 ![](https://i.imgur.com/prXJDHe.png)
 
 If a windows like below pops up, click on 'More Info'. The window would then display a few buttons. Click on 'Run anyway'.
-![](https://i.imgur.com/H5t0yxe.png)![](https://i.imgur.com/EyTl2rX.png)
+![](https://i.imgur.com/bYvFjgM.png) ![](https://i.imgur.com/HIdOYbL.png)
