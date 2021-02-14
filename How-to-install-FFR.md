@@ -11,7 +11,7 @@ Windows 7 and later:
 4. Go to the directory containing the downloaded zip file Right-click the zip file and click on 'Extract All...'.
 ![](https://i.imgur.com/URXZOTt.png)
 
-5. A window would popup and ask you to pick a destination to extract the files to. You may pick a directory to extract the game files into. Click on the 'Extract' button.
+5. A window would popup and ask you to pick a destination to extract the files to. You may pick a directory to extract the game files into. Click on 'Extract'.
 ![](https://i.imgur.com/bMQWS44.png)
 
 6. Navigate to the directory containing the extracted files, and click into the extracted folder. It should have the same name as the zip, but without the '.zip' suffix after it.
