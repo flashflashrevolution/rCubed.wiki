@@ -1,5 +1,3 @@
-Draft in progress
-
 1. Go to [https://www.flashflashrevolution.com](https://www.flashflashrevolution.com) and click on the blue '**Download FFR**' button.<br>
 ![](https://i.imgur.com/kjkrfwr.png)
 
