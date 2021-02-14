@@ -1,24 +1,23 @@
 Draft in progress
 
-Go to [https://www.flashflashrevolution.com](https://www.flashflashrevolution.com) and click on the blue 'Download FFR' button.
-![](https://i.imgur.com/YnZtpu9.png)
+1. Go to [https://www.flashflashrevolution.com](https://www.flashflashrevolution.com) and click on the blue '**Download FFR**' button.<br>
+![](https://i.imgur.com/kjkrfwr.png)
 
-Click on one of the 'Download' buttons. A zip file should be downloaded onto your computer. Note the bitness of the rCubed Engine you're downloading: 64-bit computers could run both the 32-bit and 64-bit versions, but 32-bit computers may only run the 32-bit versions.
-![](https://i.imgur.com/Q9lLIvL.png)
+2. Click on one of the 'Download' buttons. A zip file should be downloaded onto your computer. Note the bitness of the rCubed Engine you're downloading: 64-bit computers could run both the 32-bit and 64-bit versions, but 32-bit computers may only run the 32-bit versions.<br>
+![](https://i.imgur.com/NpPf5Go.png)
 
-Type 'Windows Explorer' (for Windows 7) or 'File Explorer' (for Windows 8, 8.1 and 10) into the Start Menu and open it.
+3. Type 'Windows Explorer' (for Windows 7) or 'File Explorer' (for Windows 8, 8.1 and 10) into the Start Menu and open it.
 
-Go to the directory containing the downloaded zip file Right-click the zip file and click on 'Extract All...'.
-![](https://i.imgur.com/URXZOTt.png)
+4. Go to the directory containing the downloaded zip file. Right-click the zip file and click on 'Extract All...'.<br>
+![](https://i.imgur.com/bCbHajA.png)
 
-A window would popup and ask you to pick a destination to extract the files to. You may pick a directory to extract the game files into. Click on 'Extract'.
+5. A window would pop up. Pick a destination to extract the files to. Click on '<u>E</u>xtract'.<br>
 ![](https://i.imgur.com/AlQ2UjX.png)
 
-Navigate to the directory containing the extracted files, and click into the extracted folder. It should have the same name as the zip, but without the '.zip' suffix after it.
-![](https://i.imgur.com/pQIHH1L.png)
+6. Navigate to the directory containing the extracted files, and click into the extracted folder. It should have the same name as the zip, but without the '.zip' suffix after it.
 
-Click into the folder named 'R3Release'. Double-click on the file named 'R3.exe' to start the game.
-![](https://i.imgur.com/prXJDHe.png)
+7. Click into the folder named 'R3Release'. Double-click on the file named 'R3.exe' to start the game.<br>
+![](https://i.imgur.com/iZ83p8m.png)
 
-If a windows like below pops up, click on 'More Info'. The window would then display a few buttons. Click on 'Run anyway'.
+8. If a window that says 'Windows protected your PC' pops up, click on 'More Info'. The window would then display a few buttons. Click on 'Run anyway'.<br>
 ![](https://i.imgur.com/bYvFjgM.png) ![](https://i.imgur.com/HIdOYbL.png)
