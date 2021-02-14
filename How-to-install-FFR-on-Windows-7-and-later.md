@@ -1,6 +1,5 @@
 Draft in progress
 
-Windows 7 and later:
 1. Go to [https://www.flashflashrevolution.com](https://www.flashflashrevolution.com) and click on the blue 'Download FFR' button.
 ![](https://i.imgur.com/YnZtpu9.png)
 
@@ -20,6 +19,5 @@ Windows 7 and later:
 7. Click into the folder named 'R3Release'. Double-click on the file named 'R3.exe' to start the game.
 ![](https://i.imgur.com/prXJDHe.png)
 
-macOS: TBD
-Linux: TBD
-ChromeOS: TBD
+8. If a windows like below pops up, click on 'More Info'. The window would then display a few buttons. Click on 'Run anyway'.
+![](https://i.imgur.com/H5t0yxe.png)![](https://i.imgur.com/EyTl2rX.png)
