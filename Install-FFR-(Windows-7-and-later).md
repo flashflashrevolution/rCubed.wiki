@@ -20,3 +20,7 @@ Note the bitness of the rCubed Engine you're downloading: 64-bit computers could
 
 8. If a window that says 'Windows protected your PC' pops up, click on 'More Info'. The window would then display a few buttons. Click on 'Run anyway'.<br>
 ![](https://camo.githubusercontent.com/374059e57a723cc223ef9fc5b2df67dc6dbb5d28c6d88a42fcac9a51faccccf2/68747470733a2f2f692e696d6775722e636f6d2f625976466a674d2e706e67) ![](https://camo.githubusercontent.com/8551094409ca9e7e1196a18bf4108edf054ccade8ed4fe20edc6bf48b8d07faa/68747470733a2f2f692e696d6775722e636f6d2f4849644f59624c2e706e67)
+
+<u>Creating a shortcut for FFR</u>:
+1. Right-click on 'R3.exe' and click on either 'Pin to Start' or 'Pin to taskbar'.
+2. You can now run FFR by clicking on its icon in the Start Menu or taskbar without opening the folder containing it.
