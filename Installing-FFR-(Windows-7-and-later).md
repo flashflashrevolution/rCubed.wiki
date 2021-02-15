@@ -13,7 +13,7 @@ Note the bitness of the rCubed Engine you're downloading: 64-bit computers could
 5. A window should pop up. Pick a destination to extract the files to. Click on '<u>E</u>xtract'.<br>
 ![](https://camo.githubusercontent.com/01096ffb6715dc7deec7b205e35168f7f8190581324218a2417f8d1ce4a98f14/68747470733a2f2f692e696d6775722e636f6d2f416c5132556a582e706e67)
 
-6. Navigate to the directory containing the extracted files, and click into the extracted folder. It should have the same name as the zip, but without the '.zip' suffix after it.
+6. Navigate to the directory containing the extracted files, and click into the extracted folder.
 
 7. Click into the folder named 'R3Release'. Double-click on the file named 'R3.exe' to start the game.<br>
 ![](https://camo.githubusercontent.com/49fd31eef6c983edf9af9284d2d4570d5a4de6b9b5f491f9ed822152aa0cd5f4/68747470733a2f2f692e696d6775722e636f6d2f695a383370386d2e706e67)
@@ -24,3 +24,5 @@ Note the bitness of the rCubed Engine you're downloading: 64-bit computers could
 <u>Creating a shortcut for FFR</u>:
 1. Right-click on 'R3.exe' and click on either 'Pin to Start' or 'Pin to taskbar'.
 2. You can now run FFR by clicking on its icon in the Start Menu or taskbar without opening the folder containing it.
+
+NOTE: If you don't see 'R3.exe' but see 'R3' instead, don't worry. This is because Windows Explorer / File Explorer hid the extensions of files (e.g. '.txt', '.docx', '.exe'). In this case, 'R3' is actually 'R3.exe'.
