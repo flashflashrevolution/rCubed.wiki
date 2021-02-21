@@ -27,7 +27,11 @@
 
 ### NOTE 1:
 64-bit Windows could run both the 32-bit and 64-bit engines, but 32-bit Windows may only run 32-bit engines.<br>
-You may check whether the version of Windows you're using is 32-bit or 64-bit by following the instructions under the section '<u>How do I tell if my computer can run a 64-bit version of Windows?</u>' [here](https://support.microsoft.com/en-us/windows/32-bit-and-64-bit-windows-frequently-asked-questions-c6ca9541-8dce-4d48-0415-94a3faa2e13d).
+To check whether the version of Windows you're using is 32-bit or 64-bit, following these instructions:
+
+1. Click on the Start button to open the Start Menu.
+2. For Windows 10, 8.1 and 8, type 'Settings' and open the Settings app, then go to System > About; for Windows 7, right-click 'Computer' and select 'Properties'.
+3. Under 'Device specifications' (Windows 10, 8.1 and 8) or 'System' (Windows 7), look for 'System type'.
 
 ### NOTE 2:
 If you need to enter administrator credentials to extract the files to the directory you've chosen but you don't know what they are, or if you can't extract them there, try selecting a different directory (e.g. C:\Users\\<your_username>\Desktop).
@@ -49,6 +53,7 @@ No, it is not. FFR's source code is available for everyone to review and audit, 
 
 ### COMMON MISTAKES:
 <u>Mistake 1</u>: Running the game with files moved outside the zip folder (e.g. putting _just_ the FFR executable into the 'Program Files' directory).<br>
-**Solution**: Place all files back into the zip folder like they were originally, and try running the game again.<br>
+**Solution**: Place all files back into the zip folder like they were originally, and try running the game again.
+
 <u>Mistake 2</u>: Running the game without extracting all files from the zip.<br>
 **Solution**: Instead of directly clicking into the zip and running the game there, follow steps 4-5 to extract the files.
