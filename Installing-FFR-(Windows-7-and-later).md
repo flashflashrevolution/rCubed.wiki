@@ -25,4 +25,7 @@ Note the bitness of the rCubed Engine you're downloading: 64-bit computers could
 1. Right-click on 'R3.exe' and click on either 'Pin to Start' or 'Pin to taskbar'.
 2. You can now run FFR by clicking on its icon in the Start Menu or taskbar without opening the folder containing it.
 
-NOTE: If you don't see 'R3.exe' but see 'R3' instead, don't worry. This is because Windows Explorer / File Explorer hid the extensions of files (e.g. '.txt', '.docx', '.exe'). In this case, 'R3' is actually 'R3.exe'.
+NOTE 1: If you don't see 'R3.exe' but see 'R3' instead, don't worry. This is because Windows Explorer / File Explorer hid the extensions of files (e.g. '.txt', '.docx', '.exe'). In this case, 'R3' is actually 'R3.exe'.<br>
+NOTE 2: Do NOT move anything outside the zip folder! You may rename the folder, but moving things outside of it (e.g. putting _just_ the FFR executable into the 'Program Files' directory) would give you an error that looks like the following when you run the game:<br>
+![](https://camo.githubusercontent.com/6bb636c14db35a5487da3145ee663501832c44eb9d72e86f98b7852f91c519ad/68747470733a2f2f692e696d6775722e636f6d2f5537726a7850632e706e67)<br>
+NOTE 3: Remember to unzip the archive before you run the game! If you don't, you'd get the same error as shown in Note 2.
