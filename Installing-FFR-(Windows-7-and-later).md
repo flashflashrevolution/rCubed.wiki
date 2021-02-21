@@ -1,9 +1,7 @@
 1. Go to [https://www.flashflashrevolution.com](https://www.flashflashrevolution.com) and click on the blue '**Download FFR**' button, or go to [https://www.flashflashrevolution.com/download](https://www.flashflashrevolution.com/download).<br>
 ![](https://camo.githubusercontent.com/0aed157712701ba4ae41e8980e1334fdc292fd0e006bb5ddfbe89c335eaaf6f4/68747470733a2f2f692e696d6775722e636f6d2f6b6a6b726677722e706e67)
 
-2. Click on one of the 'Download' buttons. A zip file should be downloaded onto your computer.<br>
-Note the bitness of the rCubed Engine you're downloading: 64-bit Windows could run both the 32-bit and 64-bit engines, but 32-bit Windows may only run the 32-bit engines.<br>
-You may check whether the version of Windows you're using is 32-bit or 64-bit by following the instructions [here](https://support.microsoft.com/en-us/windows/32-bit-and-64-bit-windows-frequently-asked-questions-c6ca9541-8dce-4d48-0415-94a3faa2e13d).<br>
+2. Select an engine build with a bitness your version of Windows could handle<sup>(NOTE 1)</sup>, and click on its 'Download' button. A zip file should be downloaded onto your computer.<br>
 ![](https://camo.githubusercontent.com/b6959ee1ce5a1e3c97f697299dded9c7910ae3898eb519b8654b740967e01095/68747470733a2f2f692e696d6775722e636f6d2f4e70506635476f2e706e67)
 
 3. Type 'Windows Explorer' (for Windows 7) or 'File Explorer' (for Windows 8, 8.1 and 10) into the Start Menu and open it.
@@ -11,7 +9,7 @@ You may check whether the version of Windows you're using is 32-bit or 64-bit by
 4. Go to the directory containing the downloaded zip file. Right-click the zip file and click on 'Extract All...' (without 7-Zip) or '7-Zip' > 'Extract files...' (with 7-Zip).<br>
 ![](https://camo.githubusercontent.com/1a5db7708bb2dcb90a9cecc75fe7d8c2e46fee5325794f78924beddf15f21a06/68747470733a2f2f692e696d6775722e636f6d2f62436248616a412e706e67)
 
-5. A window should pop up. Pick a destination to extract the files to. Click on '<u>E</u>xtract'.<br>
+5. A window should pop up. Pick a destination to extract the files to. Click on '<u>E</u>xtract'.<sup>(NOTE 2)</sup><br>
 ![](https://camo.githubusercontent.com/01096ffb6715dc7deec7b205e35168f7f8190581324218a2417f8d1ce4a98f14/68747470733a2f2f692e696d6775722e636f6d2f416c5132556a582e706e67)
 
 6. Navigate to the directory containing the extracted files, and click into the extracted folder.
@@ -22,12 +20,25 @@ You may check whether the version of Windows you're using is 32-bit or 64-bit by
 8. If a window that says 'Windows protected your PC' pops up, click on 'More Info'. The window would then display a few buttons. Click on 'Run anyway'.<br>
 ![](https://camo.githubusercontent.com/374059e57a723cc223ef9fc5b2df67dc6dbb5d28c6d88a42fcac9a51faccccf2/68747470733a2f2f692e696d6775722e636f6d2f625976466a674d2e706e67) ![](https://camo.githubusercontent.com/8551094409ca9e7e1196a18bf4108edf054ccade8ed4fe20edc6bf48b8d07faa/68747470733a2f2f692e696d6775722e636f6d2f4849644f59624c2e706e67)
 
-9. Creating an FFR shortcut:
+9. The game should now be running for you!<sup>(NOTE 3)</sup>
+
+10. Creating an FFR shortcut:
     1. Right-click on the FFR executable, then click on either 'Pin to Start' or 'Pin to taskbar'.
     2. You can now run FFR by clicking on its icon in the Start Menu or taskbar without opening the folder containing it.
 
-COMMON ERRORS:<br>
+NOTE 1:<br>
+64-bit Windows could run both the 32-bit and 64-bit engines, but 32-bit Windows may only run 32-bit engines.<br>
+You may check whether the version of Windows you're using is 32-bit or 64-bit by following the instructions [here](https://support.microsoft.com/en-us/windows/32-bit-and-64-bit-windows-frequently-asked-questions-c6ca9541-8dce-4d48-0415-94a3faa2e13d).<br>
+
+NOTE 2:<br>
+If you need to enter administrator credentials to extract the files to the directory you've chosen but you don't know what they are, or if you can't extract them there, try selecting a different directory (e.g. C:\Users\...\Desktop).<br>
+
+NOTE 3:<br>
+If the game doesn't start and you get the following error, check whether you've done any of the common mistakes.
 ![](https://camo.githubusercontent.com/6bb636c14db35a5487da3145ee663501832c44eb9d72e86f98b7852f91c519ad/68747470733a2f2f692e696d6775722e636f6d2f5537726a7850632e706e67)<br>
-This error occurs due to these reasons:
-1. Running the game with files moved outside the zip folder (e.g. putting _just_ the FFR executable into the 'Program Files' directory)
-2. Running the game without extracting all files from the zip
+
+COMMON MISTAKES:<br>
+<u>Mistake 1</u>: Running the game with files moved outside the zip folder (e.g. putting _just_ the FFR executable into the 'Program Files' directory).<br>
+**Solution**: Place all files back into the zip folder like they were originally, and try running the game again.<br>
+<u>Mistake 2</u>: Running the game without extracting all files from the zip.<br>
+**Solution**: Instead of directly clicking into the zip and running the game there, follow steps 4-5 to extract the files.
