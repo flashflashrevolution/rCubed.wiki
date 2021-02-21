@@ -2,7 +2,8 @@
 ![](https://camo.githubusercontent.com/0aed157712701ba4ae41e8980e1334fdc292fd0e006bb5ddfbe89c335eaaf6f4/68747470733a2f2f692e696d6775722e636f6d2f6b6a6b726677722e706e67)
 
 2. Click on one of the 'Download' buttons. A zip file should be downloaded onto your computer.<br>
-Note the bitness of the rCubed Engine you're downloading: 64-bit computers could run both the 32-bit and 64-bit versions, but 32-bit computers may only run the 32-bit versions. You may check whether your computer is 32-bit or 64-bit by following the instructions [here](https://support.microsoft.com/en-us/windows/32-bit-and-64-bit-windows-frequently-asked-questions-c6ca9541-8dce-4d48-0415-94a3faa2e13d).<br>
+Note the bitness of the rCubed Engine you're downloading: 64-bit Windows could run both the 32-bit and 64-bit engines, but 32-bit Windows may only run the 32-bit engines.<br>
+You may check whether the version of Windows you're using is 32-bit or 64-bit by following the instructions [here](https://support.microsoft.com/en-us/windows/32-bit-and-64-bit-windows-frequently-asked-questions-c6ca9541-8dce-4d48-0415-94a3faa2e13d).<br>
 ![](https://camo.githubusercontent.com/b6959ee1ce5a1e3c97f697299dded9c7910ae3898eb519b8654b740967e01095/68747470733a2f2f692e696d6775722e636f6d2f4e70506635476f2e706e67)
 
 3. Type 'Windows Explorer' (for Windows 7) or 'File Explorer' (for Windows 8, 8.1 and 10) into the Start Menu and open it.
