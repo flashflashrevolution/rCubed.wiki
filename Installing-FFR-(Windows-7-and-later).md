@@ -20,7 +20,7 @@
 8. If a window that says 'Windows protected your PC' pops up, click on 'More Info'. The window would then display a few buttons. Click on 'Run anyway'.<br>
 ![](https://camo.githubusercontent.com/374059e57a723cc223ef9fc5b2df67dc6dbb5d28c6d88a42fcac9a51faccccf2/68747470733a2f2f692e696d6775722e636f6d2f625976466a674d2e706e67) ![](https://camo.githubusercontent.com/8551094409ca9e7e1196a18bf4108edf054ccade8ed4fe20edc6bf48b8d07faa/68747470733a2f2f692e696d6775722e636f6d2f4849644f59624c2e706e67)
 
-9. The game should now be running for you!<sup>([NOTE 3](#note-3))</sup>
+9. The game should now be running for you!<sup>([NOTE 3](#note-3)) ([NOTE 4](#note-4))</sup>
 
 10. Creating an FFR shortcut:
     1. Right-click on the FFR executable, then click on either 'Pin to Start' or 'Pin to taskbar'.
