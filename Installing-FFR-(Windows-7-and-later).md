@@ -16,14 +16,14 @@ You may check whether the version of Windows you're using is 32-bit or 64-bit by
 
 6. Navigate to the directory containing the extracted files, and click into the extracted folder.
 
-7. Click into the folder named 'R3Release'. Double-click on the file named 'R3.exe' or 'R3' to start the game.<br>
+7. Click into the folder named 'R3Release'. Double-click on the FFR executable ('R3.exe' or 'R3') to start the game. It should have a logo like the one from the website.<br>
 ![](https://camo.githubusercontent.com/49fd31eef6c983edf9af9284d2d4570d5a4de6b9b5f491f9ed822152aa0cd5f4/68747470733a2f2f692e696d6775722e636f6d2f695a383370386d2e706e67)
 
 8. If a window that says 'Windows protected your PC' pops up, click on 'More Info'. The window would then display a few buttons. Click on 'Run anyway'.<br>
 ![](https://camo.githubusercontent.com/374059e57a723cc223ef9fc5b2df67dc6dbb5d28c6d88a42fcac9a51faccccf2/68747470733a2f2f692e696d6775722e636f6d2f625976466a674d2e706e67) ![](https://camo.githubusercontent.com/8551094409ca9e7e1196a18bf4108edf054ccade8ed4fe20edc6bf48b8d07faa/68747470733a2f2f692e696d6775722e636f6d2f4849644f59624c2e706e67)
 
-9. Creating a shortcut for FFR:
-    1. Right-click on 'R3.exe' or 'R3', then click on either 'Pin to Start' or 'Pin to taskbar'.
+9. Creating an FFR shortcut:
+    1. Right-click on the FFR executable, then click on either 'Pin to Start' or 'Pin to taskbar'.
     2. You can now run FFR by clicking on its icon in the Start Menu or taskbar without opening the folder containing it.
 
 COMMON ERRORS:<br>
