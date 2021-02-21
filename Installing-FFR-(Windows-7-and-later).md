@@ -1,4 +1,4 @@
-1. Go to [https://www.flashflashrevolution.com](https://www.flashflashrevolution.com) and click on the blue '**Download FFR**' button.<br>
+1. Go to [https://www.flashflashrevolution.com](https://www.flashflashrevolution.com) and click on the blue '**Download FFR**' button, or go to [https://www.flashflashrevolution.com/download](https://www.flashflashrevolution.com/download).<br>
 ![](https://camo.githubusercontent.com/0aed157712701ba4ae41e8980e1334fdc292fd0e006bb5ddfbe89c335eaaf6f4/68747470733a2f2f692e696d6775722e636f6d2f6b6a6b726677722e706e67)
 
 2. Click on one of the 'Download' buttons. A zip file should be downloaded onto your computer.<br>
