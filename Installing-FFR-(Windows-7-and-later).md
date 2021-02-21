@@ -12,9 +12,9 @@
 5. A window should pop up. Pick a destination to extract the files to. Click on '<u>E</u>xtract'.<sup>([NOTE 2](#note-2))</sup><br>
 ![](https://camo.githubusercontent.com/01096ffb6715dc7deec7b205e35168f7f8190581324218a2417f8d1ce4a98f14/68747470733a2f2f692e696d6775722e636f6d2f416c5132556a582e706e67)
 
-6. Navigate to the directory containing the extracted files, and click into the extracted folder.
+6. Navigate to the directory containing the extracted files. Click into the extracted folder, and then click into the folder there.
 
-7. Click into the folder named 'R3Release'. Double-click on the FFR executable ('R3.exe' or 'R3') to start the game. It should have a logo like the one from the website.<br>
+7. Double-click on the FFR executable to start the game. It should have a logo like the one from the website.<br>
 ![](https://camo.githubusercontent.com/49fd31eef6c983edf9af9284d2d4570d5a4de6b9b5f491f9ed822152aa0cd5f4/68747470733a2f2f692e696d6775722e636f6d2f695a383370386d2e706e67)
 
 8. If a window that says 'Windows protected your PC' pops up, click on 'More Info'. The window would then display a few buttons. Click on 'Run anyway'.<br>
@@ -22,16 +22,15 @@
 
 9. The game should now be running for you!<sup>([NOTE 3](#note-3)) ([NOTE 4](#note-4))</sup>
 
-10. Creating an FFR shortcut:
-    1. Right-click on the FFR executable, then click on either 'Pin to Start' or 'Pin to taskbar'.
-    2. You can now run FFR by clicking on its icon in the Start Menu or taskbar without opening the folder containing it.
+10. <u>Save time with an FFR shortcut</u>: Right-click on the FFR executable, then click on either 'Pin to Start' or 'Pin to taskbar'. You can then run FFR by clicking on its icon in the Start Menu or taskbar without opening the folder containing it every time.<br>
+![](https://camo.githubusercontent.com/0ad5dc7be4696b462ee0b2eb452041fc7d0cc9797db91e61be3dd46820a739b1/68747470733a2f2f692e696d6775722e636f6d2f6f306f594b356d2e706e67) ![](https://camo.githubusercontent.com/b2dc1de34ee740efb67e9c240375f89e771b0edad2e5751c08c07fa94c024c35/68747470733a2f2f692e696d6775722e636f6d2f5a79724f4179782e706e67)
 
 ### NOTE 1:
 64-bit Windows could run both the 32-bit and 64-bit engines, but 32-bit Windows may only run 32-bit engines.<br>
 You may check whether the version of Windows you're using is 32-bit or 64-bit by following the instructions under the section '<u>How do I tell if my computer can run a 64-bit version of Windows?</u>' [here](https://support.microsoft.com/en-us/windows/32-bit-and-64-bit-windows-frequently-asked-questions-c6ca9541-8dce-4d48-0415-94a3faa2e13d).
 
 ### NOTE 2:
-If you need to enter administrator credentials to extract the files to the directory you've chosen but you don't know what they are, or if you can't extract them there, try selecting a different directory (e.g. C:\Users\\...\Desktop).
+If you need to enter administrator credentials to extract the files to the directory you've chosen but you don't know what they are, or if you can't extract them there, try selecting a different directory (e.g. C:\Users\\<your_username>\Desktop).
 
 ### NOTE 3:
 If the game doesn't start and you get the following error instead, check whether you've done any of the [common mistakes](#common-mistakes).<br>
