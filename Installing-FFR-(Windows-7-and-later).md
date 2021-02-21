@@ -28,14 +28,25 @@
 
 ### NOTE 1:
 64-bit Windows could run both the 32-bit and 64-bit engines, but 32-bit Windows may only run 32-bit engines.<br>
-You may check whether the version of Windows you're using is 32-bit or 64-bit by following the instructions under the section '<u>How do I tell if my computer can run a 64-bit version of Windows?</u>' [here](https://support.microsoft.com/en-us/windows/32-bit-and-64-bit-windows-frequently-asked-questions-c6ca9541-8dce-4d48-0415-94a3faa2e13d).<br>
+You may check whether the version of Windows you're using is 32-bit or 64-bit by following the instructions under the section '<u>How do I tell if my computer can run a 64-bit version of Windows?</u>' [here](https://support.microsoft.com/en-us/windows/32-bit-and-64-bit-windows-frequently-asked-questions-c6ca9541-8dce-4d48-0415-94a3faa2e13d).
 
 ### NOTE 2:
-If you need to enter administrator credentials to extract the files to the directory you've chosen but you don't know what they are, or if you can't extract them there, try selecting a different directory (e.g. C:\Users\\...\Desktop).<br>
+If you need to enter administrator credentials to extract the files to the directory you've chosen but you don't know what they are, or if you can't extract them there, try selecting a different directory (e.g. C:\Users\\...\Desktop).
 
 ### NOTE 3:
-If the game doesn't start and you get the following error, check whether you've done any of the [common mistakes](#common-mistakes).<br>
-![](https://camo.githubusercontent.com/6bb636c14db35a5487da3145ee663501832c44eb9d72e86f98b7852f91c519ad/68747470733a2f2f692e696d6775722e636f6d2f5537726a7850632e706e67)<br>
+If the game doesn't start and you get the following error instead, check whether you've done any of the [common mistakes](#common-mistakes).<br>
+![](https://camo.githubusercontent.com/6bb636c14db35a5487da3145ee663501832c44eb9d72e86f98b7852f91c519ad/68747470733a2f2f692e696d6775722e636f6d2f5537726a7850632e706e67)
+
+### NOTE 4:
+If you're using an antivirus program (Windows Defender, Avast, Bitdefender, ESET, Kaspersky, Malwarebytes, McAfee, Norton etc.), there's a chance it would flag the FFR executable as a virus, [even though it isn't](#is-ffr-a-virus). When it does that, you may notice any of the following:<br>
+* FFR is blocked from starting up.
+* FFR runs successfully for a few times, but suddenly you can't run it again.
+* The game files are deleted after running FFR.
+
+To stop your antivirus from preventing you to play FFR, you'd need to make an exception for FFR in your antivirus program's settings, and you might need to reinstall FFR if your antivirus deleted it.
+
+### IS FFR A VIRUS?
+No, it is not. FFR's source code is available for everyone to review and audit, as can be seen [here](https://github.com/flashflashrevolution/rCubed). We have not put any code that would damage or destroy your computer, nor do we steal your data when you play FFR.
 
 ### COMMON MISTAKES:
 <u>Mistake 1</u>: Running the game with files moved outside the zip folder (e.g. putting _just_ the FFR executable into the 'Program Files' directory).<br>
