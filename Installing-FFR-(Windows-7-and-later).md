@@ -16,17 +16,19 @@ You may check whether the version of Windows you're using is 32-bit or 64-bit by
 
 6. Navigate to the directory containing the extracted files, and click into the extracted folder.
 
-7. Click into the folder named 'R3Release'. Double-click on the file named 'R3.exe' to start the game.<br>
+7. Click into the folder named 'R3Release'. Double-click on the file named 'R3.exe' or 'R3' to start the game.<br>
 ![](https://camo.githubusercontent.com/49fd31eef6c983edf9af9284d2d4570d5a4de6b9b5f491f9ed822152aa0cd5f4/68747470733a2f2f692e696d6775722e636f6d2f695a383370386d2e706e67)
 
 8. If a window that says 'Windows protected your PC' pops up, click on 'More Info'. The window would then display a few buttons. Click on 'Run anyway'.<br>
 ![](https://camo.githubusercontent.com/374059e57a723cc223ef9fc5b2df67dc6dbb5d28c6d88a42fcac9a51faccccf2/68747470733a2f2f692e696d6775722e636f6d2f625976466a674d2e706e67) ![](https://camo.githubusercontent.com/8551094409ca9e7e1196a18bf4108edf054ccade8ed4fe20edc6bf48b8d07faa/68747470733a2f2f692e696d6775722e636f6d2f4849644f59624c2e706e67)
 
-<u>Creating a shortcut for FFR</u>:
-1. Right-click on 'R3.exe' and click on either 'Pin to Start' or 'Pin to taskbar'.
-2. You can now run FFR by clicking on its icon in the Start Menu or taskbar without opening the folder containing it.
+9. Creating a shortcut for FFR:
+    1. Right-click on 'R3.exe' or 'R3', then click on either 'Pin to Start' or 'Pin to taskbar'.
+    2. You can now run FFR by clicking on its icon in the Start Menu or taskbar without opening the folder containing it.
 
-NOTE 1: If you don't see 'R3.exe' but see 'R3' instead, don't worry. This is because Windows Explorer / File Explorer hid the extensions of files (e.g. '.txt', '.docx', '.exe'). In this case, 'R3' is actually 'R3.exe'.
+COMMON MISTAKES:
+1. Running the game with files moved outside the zip folder (e.g. putting _just_ the FFR executable into the 'Program Files' directory)
+2. Running the game without extracting all files from the zip
 
-NOTE 2: The following error would occur if you ran the game with game files moved outside the zip folder (e.g. putting _just_ the FFR executable into the 'Program Files' directory) or without extracting all files from the zip:<br>
-![](https://camo.githubusercontent.com/6bb636c14db35a5487da3145ee663501832c44eb9d72e86f98b7852f91c519ad/68747470733a2f2f692e696d6775722e636f6d2f5537726a7850632e706e67)<br>
+The following error would occur if either of these mistakes are made:<br>
+![](https://camo.githubusercontent.com/6bb636c14db35a5487da3145ee663501832c44eb9d72e86f98b7852f91c519ad/68747470733a2f2f692e696d6775722e636f6d2f5537726a7850632e706e67)
