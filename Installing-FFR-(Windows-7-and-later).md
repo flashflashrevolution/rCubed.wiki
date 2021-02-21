@@ -8,7 +8,7 @@ You may check whether the version of Windows you're using is 32-bit or 64-bit by
 
 3. Type 'Windows Explorer' (for Windows 7) or 'File Explorer' (for Windows 8, 8.1 and 10) into the Start Menu and open it.
 
-4. Go to the directory containing the downloaded zip file. Right-click the zip file and click on 'Extract All...'.<br>
+4. Go to the directory containing the downloaded zip file. Right-click the zip file and click on 'Extract All...' (without 7-Zip) or '7-Zip' > 'Extract files...' (with 7-Zip).<br>
 ![](https://camo.githubusercontent.com/1a5db7708bb2dcb90a9cecc75fe7d8c2e46fee5325794f78924beddf15f21a06/68747470733a2f2f692e696d6775722e636f6d2f62436248616a412e706e67)
 
 5. A window should pop up. Pick a destination to extract the files to. Click on '<u>E</u>xtract'.<br>
@@ -26,9 +26,8 @@ You may check whether the version of Windows you're using is 32-bit or 64-bit by
     1. Right-click on 'R3.exe' or 'R3', then click on either 'Pin to Start' or 'Pin to taskbar'.
     2. You can now run FFR by clicking on its icon in the Start Menu or taskbar without opening the folder containing it.
 
-COMMON MISTAKES:
+COMMON ERRORS:<br>
+![](https://camo.githubusercontent.com/6bb636c14db35a5487da3145ee663501832c44eb9d72e86f98b7852f91c519ad/68747470733a2f2f692e696d6775722e636f6d2f5537726a7850632e706e67)<br>
+This error occurs due to these reasons:
 1. Running the game with files moved outside the zip folder (e.g. putting _just_ the FFR executable into the 'Program Files' directory)
 2. Running the game without extracting all files from the zip
-
-The following error would occur if either of these mistakes are made:<br>
-![](https://camo.githubusercontent.com/6bb636c14db35a5487da3145ee663501832c44eb9d72e86f98b7852f91c519ad/68747470733a2f2f692e696d6775722e636f6d2f5537726a7850632e706e67)
