@@ -4,7 +4,7 @@
 2. Select an engine build with a bitness your version of Windows could handle<sup>([NOTE 1](#note-1))</sup>, and click on its 'Download' button. A zip file should be downloaded onto your computer.<br>
 ![](https://camo.githubusercontent.com/b6959ee1ce5a1e3c97f697299dded9c7910ae3898eb519b8654b740967e01095/68747470733a2f2f692e696d6775722e636f6d2f4e70506635476f2e706e67)
 
-3. Type 'Windows Explorer' (for Windows 7) or 'File Explorer' (for Windows 8, 8.1 and 10) into the Start Menu and open it.
+3. Type 'File Explorer' (Windows 10, 8.1 and 8) or 'Windows Explorer' (Windows 7) or into the Start Menu and open it.
 
 4. Go to the directory containing the downloaded zip file. Right-click the zip file and click on 'Extract All...' (without 7-Zip) or '7-Zip' > 'Extract files...' (with 7-Zip).<br>
 ![](https://camo.githubusercontent.com/1a5db7708bb2dcb90a9cecc75fe7d8c2e46fee5325794f78924beddf15f21a06/68747470733a2f2f692e696d6775722e636f6d2f62436248616a412e706e67)
