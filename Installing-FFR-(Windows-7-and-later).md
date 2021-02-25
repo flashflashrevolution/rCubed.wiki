@@ -4,7 +4,7 @@
 2. Select an engine build with a bitness your version of Windows could handle ([32-bit or 64-bit?](#32-bit-or-64-bit)), and click on its 'Download' button. A zip file should be downloaded onto your computer.<br>
 ![](https://camo.githubusercontent.com/b6959ee1ce5a1e3c97f697299dded9c7910ae3898eb519b8654b740967e01095/68747470733a2f2f692e696d6775722e636f6d2f4e70506635476f2e706e67)
 
-3. Type 'File Explorer' (Windows 10, 8.1 and 8) or 'Windows Explorer' (Windows 7) or into the Start Menu and open it.
+3. Type 'File Explorer' (Windows 10, 8.1 and 8) or 'Windows Explorer' (Windows 7) into the Start Menu and open it.
 
 4. Go to the directory containing the downloaded zip file. Right-click the zip file and click on 'Extract All...' (without 7-Zip) or '7-Zip' > 'Extract files...' (with 7-Zip).<br>
 ![](https://camo.githubusercontent.com/1a5db7708bb2dcb90a9cecc75fe7d8c2e46fee5325794f78924beddf15f21a06/68747470733a2f2f692e696d6775722e636f6d2f62436248616a412e706e67)
@@ -17,7 +17,7 @@
 7. Double-click on the FFR executable to start the game. It should have a logo like the one from the website.<br>
 ![](https://camo.githubusercontent.com/49fd31eef6c983edf9af9284d2d4570d5a4de6b9b5f491f9ed822152aa0cd5f4/68747470733a2f2f692e696d6775722e636f6d2f695a383370386d2e706e67)
 
-8. If a window that says 'Windows protected your PC' pops up, click on 'More Info'. The window would then display a few buttons. Click on 'Run anyway'.<br>
+8. If a window saying 'Windows protected your PC' pops up, click on '<u>More info</u>'. The window would then display a few buttons. Click on 'Run anyway'.<br>
 ![](https://camo.githubusercontent.com/374059e57a723cc223ef9fc5b2df67dc6dbb5d28c6d88a42fcac9a51faccccf2/68747470733a2f2f692e696d6775722e636f6d2f625976466a674d2e706e67) ![](https://camo.githubusercontent.com/8551094409ca9e7e1196a18bf4108edf054ccade8ed4fe20edc6bf48b8d07faa/68747470733a2f2f692e696d6775722e636f6d2f4849644f59624c2e706e67)
 
 9. The game should now be running for you! ([Help! It doesn't run!](#errors-when-running-ffr))
@@ -29,7 +29,7 @@
 
 ### 32-bit or 64-bit?
 64-bit Windows could run both the 32-bit and 64-bit engines, but 32-bit Windows may only run 32-bit engines.<br>
-To check whether the version of Windows you're using is 32-bit or 64-bit, following these instructions:
+To check whether the version of Windows you're using is 32-bit or 64-bit, follow these instructions:
 
 1. Click on the Start button to open the Start Menu.
 2. For Windows 10, 8.1 and 8, type 'Settings' and open the Settings app, then go to System > About; for Windows 7, right-click 'Computer' and select 'Properties'.
@@ -61,7 +61,7 @@ To stop your antivirus from preventing you to play FFR, you'd need to make an ex
 
 ## Common mistakes
 <u>Mistake 1</u>: Run the game with files moved outside the zip folder (e.g. putting _just_ the FFR executable into the 'Program Files' directory).<br>
-**Solution**: Place all files back into the zip folder like they were originally.
+**Solution**: Place all those files back into the zip folder.
 
 <u>Mistake 2</u>: Click into the zip and run the game there OR run the game without extracting all files from the zip.<br>
 **Solution**: Follow steps 4-5 to extract the files.
