@@ -31,8 +31,8 @@
 64-bit Windows could run both the 32-bit and 64-bit engines, but 32-bit Windows may only run 32-bit engines.<br>
 To check whether the version of Windows you're using is 32-bit or 64-bit, follow these instructions:
 
-1. Click on the Start button to open the Start Menu.
-2. For Windows 10, 8.1 and 8, type 'Settings' and open the Settings app, then go to System > About; for Windows 7, right-click 'Computer' and select 'Properties'.
+1. Click on the Start button to open the Start Menu. The button is located in the taskbar and has the Windows logo.
+2. For Windows 10, 8.1 and 8, type 'Settings' and open it, then go to 'System' > 'About'; for Windows 7, right-click 'Computer' and select 'Properties'.
 3. Under 'Device specifications' (Windows 10, 8.1 and 8) or 'System' (Windows 7), look for 'System type'.
 
 ### I can't extract the files!
