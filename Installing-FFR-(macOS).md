@@ -26,7 +26,7 @@ To run FFR on macOS, Wine needs to be installed. It is software that could run W
 10. Have fun!
 
 ### Note for macOS Catalina users:
-<u>Only</u> the 64-bit engine could be run with Wine. For all other supported macOS versions, both the 32-bit and 64-bit engines could be run.
+<u>Only the 64-bit engine</u> could be run with Wine. For all other supported macOS versions, both the 32-bit and 64-bit engines could be run.
 
 ## Frequently asked questions
 
@@ -40,8 +40,8 @@ If you see a window like the one above prompting you to enter administrator cred
 
 ### Apple cannot check the Wine installer for malicious software!
 ![](https://user-images.githubusercontent.com/63449095/109477875-83913b80-7ab3-11eb-8bd4-4c5225ff39ed.png)<br>
-If you see a window like the one above, your computer's security settings need to be changed to make the Wine installer run:
-1. At the top left of your screen, click on the Apple logo to open up the system menu, then click on 'System Preferences...'.<br>
+If you see a window like the one above, you need to make a security exception for it to make it run:
+1. At the top left of your screen, click on the Apple logo to bring up the system menu, then click on 'System Preferences...'.<br>
 ![](https://user-images.githubusercontent.com/63449095/109479751-ac1a3500-7ab5-11eb-9064-48372ea6cbd9.png)
 
 2. The System Preferences window should pop up. Click on 'Security & Privacy'.<br>
@@ -50,8 +50,8 @@ If you see a window like the one above, your computer's security settings need t
 3. In the Security & Privacy window, go to the 'General' tab, then click on 'Open Anyway'.<br>
 ![](https://user-images.githubusercontent.com/63449095/109478987-df0ff900-7ab4-11eb-8464-e6df821f432f.png)
 
-4. A window might pop up asking you to enter administrator credentials. Enter the credentials. ([I don't know what password to enter!](#i-dont-know-what-password-to-enter-to-start-the-installation))
+4. A window might pop up asking you to enter administrator credentials. Enter them. ([I don't know what password to enter!](#i-dont-know-what-password-to-enter-to-start-the-installation))
 
-5. You might see a warning prompt asking you whether you're sure you want to open the program. Click 'Open'.
+5. You might see a warning prompt asking you whether you're sure you want to open the program. Click on 'Open'.
 
 6. The installer should now be running.
